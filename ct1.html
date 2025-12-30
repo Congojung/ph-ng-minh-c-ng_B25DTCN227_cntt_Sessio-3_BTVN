@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<body></body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <head>
+        <h2>Form đặt lịch tư vấn</h2>
+    </head>
+    <form action="" method="POST">
+        <label for="name">Họ và tên:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="date">Ngày tư vấn mong muốn:</label><br>
+        <input type="datetime-local" id="date" name="date" required><br><br>
+        <label>
+            Loại dịch vụ:
+        </label> 
+        <select name="service" required>
+            <option value="hướng nghiệp">Hướng nghiệp</option>
+            <option value="tư vấn học tập">Tư vấn học tập</option>
+        </select>
+        <br><br>
+        <label for="notes">Ghi chú thêm:</label><br>
+        <textarea id="notes" name="notes" rows="4" cols="50"></textarea><br><br>
+        <input type="submit" value="Đặt lịch">
+    </form>
+</body> 
+<head>
